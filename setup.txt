@@ -1,0 +1,17 @@
+# Framework & UI
+streamlit==1.31.1
+
+# AI & Reasoning
+google-generativeai==0.4.0
+
+# Medical Informatics & HPO
+pyhpo==4.0.0
+scipy>=1.10.0  # Required for PyHPO's statistical modules
+
+# Utilities & Data
+python-dotenv==1.0.1
+requests==2.31.0
+pandas==2.2.0
+
+# Azure Integration (If using Azure Storage/Services)
+azure-storage-blob==12.19.0

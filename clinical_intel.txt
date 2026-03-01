@@ -1,0 +1,5 @@
+RRP TREATMENT GUIDELINES 2026:
+- Papzimeos (zopapogene imadenovec): FDA Approved Aug 2025. First-line for adults with >3 surgeries/year.
+- INO-3107: Investigational DNA medicine. High T-cell response. PDUFA date Oct 2026.
+- Systemic Bevacizumab: Use for Pulmonary spread or cases resistant to immunotherapy.
+- HPO Mapping: Standardize all symptoms to Human Phenotype Ontology.

@@ -1,0 +1,7 @@
+Steps:
+======
+1. Add Gemini API/Google API key
+
+2. Install streamlit library & Run requirements.txt
+
+3. app.py: run with streamlit command (streamlit run app.py)

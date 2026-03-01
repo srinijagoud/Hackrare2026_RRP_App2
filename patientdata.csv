@@ -1,0 +1,16 @@
+﻿Age,Gender,Symptoms,Previous Surgeries,Medical Treatment,What Medical Treatment,Response to Medical Treatment,Surgical Treatment,Response to Surgical Treatment,HPV_Subtype,Anatomical_Site,ISI_Months
+34,F,HP:0002102;HP:0002094,12,Yes,Cidofovir,Poor,Yes,Poor,11,Pulmonary,2
+28,M,HP:0002102,4,No,None,N/A,Yes,Good,6,Laryngeal,8
+45,M,HP:0002102;HP:0012444,20,Yes,Bevacizumab,Good,Yes,Fair,11,Pulmonary,4
+5,F,HP:0002102;HP:0002098,8,No,None,N/A,Yes,Poor,11,Tracheal,1
+12,M,HP:0002102;HP:0002094;HP:0002104,15,Yes,Papzimeos,Good,Yes,Good,11,Laryngeal,10
+31,F,HP:0002102;HP:0002791;HP:0002094,3,Yes,Cidofovir,Fair,Yes,Good,6,Laryngeal,12
+55,M,HP:0002102;HP:0002098;HP:0012444,30,Yes,Bevacizumab,Fair,Yes,Poor,11,Bronchial,3
+8,M,HP:0002102;HP:0002104,10,No,None,N/A,Yes,Fair,11,Laryngeal,4
+42,F,HP:0002102;HP:0012444,14,Yes,INO-3107,Good,Yes,Good,6,Laryngeal,14
+22,M,HP:0002102;HP:0002094;HP:0002104,25,Yes,Papzimeos,Good,Yes,Fair,11,Pulmonary,9
+60,M,HP:0002102;HP:0002791,2,No,None,N/A,Yes,Good,6,Laryngeal,18
+10,F,HP:0002102;HP:0002098;HP:0012444,18,Yes,Bevacizumab,Good,Yes,Poor,11,Tracheal,2
+38,F,HP:0002102;HP:0002094;HP:0002104,6,Yes,INO-3107,Good,Yes,Good,11,Laryngeal,11
+48,M,HP:0002102;HP:0002098;HP:0012444,40,Yes,Bevacizumab,Poor,Yes,Poor,11,Pulmonary,1
+29,F,HP:0002102;HP:0002791,5,Yes,Cidofovir,Good,Yes,Good,6,Laryngeal,9
